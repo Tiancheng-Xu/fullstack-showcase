@@ -15,10 +15,10 @@ export const awsReinvent2026Status = {
 export function ConferenceEventStatus() {
   const event = awsReinvent2026Status;
   return (
-    <div className="sharing-card-meta" data-conference-event={event.id}>
-      <p><strong>{event.title}</strong> · <span className="conference-status">{event.status}</span>（{event.start} 至 {event.end}）</p>
-      <p>暂无新增演讲正文；未整理会议回放。核对 {event.reviewed}。</p>
-      <p>证据：AWS 官方 FAQ 与大会主页。<a className="underline underline-offset-4" href={event.faq} rel="noreferrer" target="_blank">官方 FAQ</a> · <a className="underline underline-offset-4" href={event.homepage} rel="noreferrer" target="_blank">大会主页</a></p>
+    <div className="conference-event-status grid gap-2 py-3 text-sm leading-relaxed text-[#5c6b70]" data-conference-event={event.id}>
+      <div><strong>{event.title}</strong> · <span className="conference-status">{event.status}</span>（{event.start} 至 {event.end}）</div>
+      <div>暂无新增演讲正文；未整理会议回放。核对 {event.reviewed}。</div>
+      <div>证据：AWS 官方 FAQ 与大会主页。<a className="underline underline-offset-4" href={event.faq} rel="noreferrer" target="_blank">官方 FAQ</a> · <a className="underline underline-offset-4" href={event.homepage} rel="noreferrer" target="_blank">大会主页</a></div>
     </div>
   );
 }

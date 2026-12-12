@@ -27,6 +27,12 @@ describe("AWS re:Invent event status", () => {
     expect(screen.getAllByRole("link")).toHaveLength(2);
   });
 
+  it("avoids a duplicate auto-margin meta block and inherited card paragraph spacing", () => {
+    const { container } = render(<ConferenceEventStatus />);
+    expect(container.querySelector(".sharing-card-meta,p")).toBeNull();
+    expect(container.querySelector(".conference-event-status")).not.toBeNull();
+  });
+
   it("updates only the existing module without adding historical briefs or article totals", async () => {
     const root = createRootRoute({ component: Outlet });
     const route = createRoute({ getParentRoute: () => root, path: "/sharing", component: SharingIndexContent });
@@ -36,6 +42,7 @@ describe("AWS re:Invent event status", () => {
     const card = screen.getByRole("heading", { name: "AI 前瞻会议", level: 2 }).closest("article");
     expect(card).toHaveTextContent("已结束");
     expect(card).toHaveTextContent(`${conferenceEntries.length} 篇会议总结`);
+    expect(card?.querySelectorAll(".sharing-card-meta")).toHaveLength(1);
     expect(container.querySelectorAll('[data-conference-event="aws-reinvent-2026"]')).toHaveLength(1);
     expect(card?.textContent).not.toMatch(/BIZ218|BIZ323|BIZ404/);
   });

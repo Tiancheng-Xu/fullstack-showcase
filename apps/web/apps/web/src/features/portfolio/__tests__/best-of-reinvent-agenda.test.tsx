@@ -6,6 +6,10 @@ import { bestOfReinventAgenda, BestOfReinventAgenda } from "../best-of-reinvent-
 import { conferenceEntries } from "../sharing-data";
 import { AiConferenceContent, SharingIndexContent } from "../sharing-index-content";
 
+function containsUnpublishedPhysicalAiBrief(container: HTMLElement) {
+  return container.querySelector('[data-conference-official-brief="aws-reinvent-2026-physical-ai"], a[href="https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026/"]') !== null;
+}
+
 describe("Best of re:Invent official agenda", () => {
   it("renders the approved name, pending status and online activity date", () => {
     const { container } = render(<BestOfReinventAgenda />);
@@ -42,6 +46,16 @@ describe("Best of re:Invent official agenda", () => {
     expect(container.querySelector("img,video,audio,iframe,source,p,.sharing-card-meta")).toBeNull();
   });
 
+  it("distinguishes the old pre-event brief from the newly authorized post-event recap", () => {
+    const card = document.createElement("article");
+    card.innerHTML = '<a href="https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026/">Physical AI</a>';
+    expect(containsUnpublishedPhysicalAiBrief(card)).toBe(true);
+    card.innerHTML = '<div data-conference-official-brief="aws-reinvent-2026-physical-ai">Physical AI</div>';
+    expect(containsUnpublishedPhysicalAiBrief(card)).toBe(true);
+    card.innerHTML = '<a href="https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/">Physical AI recap</a>';
+    expect(containsUnpublishedPhysicalAiBrief(card)).toBe(false);
+  });
+
   it("adds one module record without including the previous unpushed batch or new article entries", async () => {
     const root = createRootRoute({ component: Outlet });
     const route = createRoute({ getParentRoute: () => root, path: "/sharing", component: SharingIndexContent });
@@ -53,7 +67,8 @@ describe("Best of re:Invent official agenda", () => {
     expect(card).toHaveTextContent(`${conferenceEntries.length} 篇会议总结`);
     expect(container.querySelectorAll('[data-conference-agenda="aws-best-of-reinvent-2026"]')).toHaveLength(1);
     expect(card.querySelector("[data-conference-official-brief]")).toBeNull();
-    expect(card.textContent).not.toMatch(/BIZ218|BIZ323|BIZ404|Physical AI/);
+    expect(card.textContent).not.toMatch(/BIZ218|BIZ323|BIZ404/);
+    expect(containsUnpublishedPhysicalAiBrief(card)).toBe(false);
     unmount();
     const archive = render(<AiConferenceContent />);
     expect(archive.container.querySelector("[data-conference-agenda]")).toBeNull();
