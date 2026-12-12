@@ -1,5 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { conferenceEntries } from "./sharing-data";
+import { ConferenceEventStatus } from "./conference-event-status";
+import { BestOfReinventAgenda } from "./best-of-reinvent-agenda";
+import { ReinventOfficialRecaps } from "./reinvent-official-recaps";
 import { SharingArticleDirectory } from "./sharing-article-directory";
 import "./sharing-index.css";
 
@@ -38,6 +41,9 @@ export function SharingIndexContent() {
           <h2>AI 前瞻会议</h2>
           <p>按会议和议题整理已有正文的演讲总结、官方文字资料与公开回顾。每条都标出已核对的来源和整理状态。</p>
           <div className="sharing-card-meta">{conferenceEntries.length} 篇会议总结 · 仅收录已有内容</div>
+          <ConferenceEventStatus />
+          <BestOfReinventAgenda />
+          <ReinventOfficialRecaps />
           <div className="sharing-card-actions">
             <a href="/sharing?topic=conference#sharing-articles" className="sharing-action">查看 AI 会议文章 <span aria-hidden="true">↘</span></a>
             <Link to="/ai-conferences" className="sharing-secondary-action">会议总结归档 ↗</Link>
