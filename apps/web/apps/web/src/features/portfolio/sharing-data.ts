@@ -11,6 +11,15 @@ export type ConferenceEntry = {
 
 // Only material traceable to public, official text belongs in this archive.
 export const conferenceEntries: ConferenceEntry[] = [
+  {"slug": "devday-2026-voice", "title": "语音智能体与图像生成", "event": "OpenAI DevDay 2026", "date": "2026.09.29", "reviewed": "2026.12.27", "status": "官方摘要已整理", "summary": "依据官方场次简介与配套资料整理，包含实践建议和证据限制。", "source": "https://openai.com/devday/2026/"},
+  {"slug": "devday-2026-webmcp", "title": "交互式网站与 WebMCP", "event": "OpenAI DevDay 2026", "date": "2026.09.29", "reviewed": "2026.12.27", "status": "官方摘要已整理", "summary": "依据官方场次简介与配套资料整理，包含实践建议和证据限制。", "source": "https://openai.com/devday/2026/"},
+  {"slug": "devday-2026-codex-product", "title": "从构想到产品的 Codex 实践", "event": "OpenAI DevDay 2026", "date": "2026.09.29", "reviewed": "2026.12.27", "status": "官方摘要已整理", "summary": "依据官方场次简介与配套资料整理，包含实践建议和证据限制。", "source": "https://openai.com/devday/2026/"},
+  {"slug": "devday-2026-work", "title": "OpenAI 如何将 ChatGPT 用于日常工作", "event": "OpenAI DevDay 2026", "date": "2026.09.29", "reviewed": "2026.12.27", "status": "官方摘要已整理", "summary": "依据官方场次简介与配套资料整理，包含实践建议和证据限制。", "source": "https://openai.com/devday/2026/"},
+  {"slug": "devday-2026-qodo", "title": "Qodo 的 AI 代码审查", "event": "OpenAI DevDay 2026", "date": "2026.09.29", "reviewed": "2026.12.27", "status": "官方摘要已整理", "summary": "依据官方场次简介与配套资料整理，包含实践建议和证据限制。", "source": "https://openai.com/devday/2026/"},
+  {"slug": "devday-2026-higgsfield", "title": "Higgsfield 的智能体算力调度", "event": "OpenAI DevDay 2026", "date": "2026.09.29", "reviewed": "2026.12.27", "status": "官方摘要已整理", "summary": "依据官方场次简介与配套资料整理，包含实践建议和证据限制。", "source": "https://openai.com/devday/2026/"},
+  {"slug": "research-model-specializer-2026", "title": "Model Specializer：领域模型微调", "event": "研究参考 · Google Research", "date": "2026.12", "reviewed": "2026.12.27", "status": "官方摘要已整理", "summary": "整理公开研究方法、实践启示与证据限制，附原始来源。", "source": "https://arxiv.org/abs/2612.25603"},
+  {"slug": "research-jagged-frontier-2026", "title": "Research acceleration：研究智能体进展", "event": "研究参考 · OpenAI", "date": "2026.12", "reviewed": "2026.12.27", "status": "官方摘要已整理", "summary": "整理公开研究方法、实践启示与证据限制，附原始来源。", "source": "https://openai.com/index/research-acceleration-jagged-frontier/"},
+
   {
     slug: "yunqi-2026",
     title: "吴泳铭：机器智能时代与阿里巴巴全栈 AI 战略路线图",

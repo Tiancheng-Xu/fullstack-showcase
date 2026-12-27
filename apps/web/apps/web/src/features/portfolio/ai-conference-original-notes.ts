@@ -1,3 +1,11 @@
+import notedevday2026voice from "./content/conference/devday-2026-voice.md?raw";
+import notedevday2026webmcp from "./content/conference/devday-2026-webmcp.md?raw";
+import notedevday2026codexproduct from "./content/conference/devday-2026-codex-product.md?raw";
+import notedevday2026work from "./content/conference/devday-2026-work.md?raw";
+import notedevday2026qodo from "./content/conference/devday-2026-qodo.md?raw";
+import notedevday2026higgsfield from "./content/conference/devday-2026-higgsfield.md?raw";
+import noteresearchmodelspecializer2026 from "./content/conference/research-model-specializer-2026.md?raw";
+import noteresearchjaggedfrontier2026 from "./content/conference/research-jagged-frontier-2026.md?raw";
 import baai from "./content/conference/baai-2026-rl.md?raw";
 import berkeley from "./content/conference/berkeley-agentic-ai-2026.md?raw";
 import buildControl from "./content/conference/build-2026-agent-control.md?raw";
@@ -14,6 +22,15 @@ import yunqiAgenticOs from "./content/conference/yunqi-2026-agentic-os.md?raw";
 // These files are copied from the author's original notes without rewriting
 // their substantive content. The renderer only deactivates vault-local links.
 export const originalConferenceNotes: Record<string, string> = {
+  "devday-2026-voice": notedevday2026voice,
+  "devday-2026-webmcp": notedevday2026webmcp,
+  "devday-2026-codex-product": notedevday2026codexproduct,
+  "devday-2026-work": notedevday2026work,
+  "devday-2026-qodo": notedevday2026qodo,
+  "devday-2026-higgsfield": notedevday2026higgsfield,
+  "research-model-specializer-2026": noteresearchmodelspecializer2026,
+  "research-jagged-frontier-2026": noteresearchjaggedfrontier2026,
+
   "yunqi-2026": yunqi,
   "yunqi-2026-agentic-os": yunqiAgenticOs,
   "openai-devday-2026": devday,
