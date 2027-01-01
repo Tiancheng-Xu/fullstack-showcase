@@ -108,7 +108,7 @@ export function DashboardContent() {
 			period: "2023–2026",
 			title: "政企低零代码 / FDE 工程师",
 			location: "宁波市公安局 · 驻场交付",
-			body: "驻场服务宁波市公安局科信、特警等相关业务部门，主控本人负责的政企低零代码与 FDE 应用交付；将业务需求转为输入、规则、输出和验收条目，权衡平台复用与定制开发，推进模块划分、系统集成和状态联动。与市局、分局科信部门及派出所保持业务沟通，协调需求变更、联调验收和上线迭代；连续交付使工程能力由前台实现拓展至前中台协作、方案取舍和问题闭环。",
+			body: "驻场服务宁波市公安局科信、特警等相关业务部门，负责本人承担的政企低代码 / 零代码应用开发与 FDE 交付；将业务需求转为输入、规则、输出和验收条目，权衡平台复用与定制开发，推进应用配置、接口对接、模块划分、系统集成和状态联动。与市局、分局科信部门及派出所保持业务沟通，协调需求变更、联调验收和上线迭代；连续交付使工程能力由前台实现拓展至前中台协作、方案取舍和问题闭环。",
 		},
 		{
 			period: "2020–2023",
@@ -226,14 +226,14 @@ export function DashboardContent() {
 					/>
 					<div className="portfolio-dashboard-module-card portfolio-glass-panel mt-5 border border-[#cfd5db] bg-white/84 p-5 shadow-sm md:p-8">
 						<p className="text-[#344252] text-base leading-8">
-							拥有 8 年软件开发经验，具备宁波交警大屏与政企低零代码项目的 FDE 驻场交付经验，主控本人负责的需求澄清、方案取舍、应用 / API、联调验收与上线迭代。主控 AI Agent、全栈与工程工具产品，连接业务价值、任务状态、工具授权、带来源检索和失败恢复；项目已上线或完成本机交付，当前增强版本与对应证据分开说明。持续参与开源共建，围绕源码排障、兼容性修复与工程维护贡献改进，并与上游维护者协作迭代。
+							拥有 8 年软件开发经验，具备政企低代码 / 零代码应用开发与宁波公安、交警项目的 FDE 驻场交付经历；在本人负责范围内完成需求澄清、平台复用与定制取舍、应用 / API 开发、系统联调、现场验收与上线迭代。主控 AI Agent、全栈与工程工具产品，连接业务价值、任务状态、工具授权、带来源检索和失败恢复；项目已上线或完成本机交付，当前增强版本与对应证据分开说明。持续参与开源共建，围绕源码排障、兼容性修复与工程维护贡献改进，并与上游维护者协作迭代。
 						</p>
 						<div className="resume-core-capabilities mt-8">
 							<h3 className="font-semibold font-serif text-[#071d34] text-lg">核心能力</h3>
 							<ol className="mt-4 grid gap-3 text-[#344252] text-sm leading-7 md:text-base">
 								<li className="grid grid-cols-[2.75rem_1fr] gap-3 border border-[#d8cfbd] bg-[#f8f3e8]/70 p-4">
 									<span className="font-bold font-serif text-[#b21f35] text-lg">01</span>
-									<p>全栈与 FDE：主控本人负责的需求、方案和交付，将业务问题转为应用功能、接口契约与验收结果，权衡复用与定制，并推动上线迭代。</p>
+									<p>全栈、低零代码与 FDE：从现场业务流程出发，负责本人承担的需求、方案与交付，权衡低零代码平台复用和定制开发，将业务问题转为应用功能、接口契约与验收结果，推进系统联调、现场验收和上线迭代。</p>
 								</li>
 								<li className="grid grid-cols-[2.75rem_1fr] gap-3 border border-[#d8cfbd] bg-[#f8f3e8]/70 p-4">
 									<span className="font-bold font-serif text-[#b21f35] text-lg">02</span>
