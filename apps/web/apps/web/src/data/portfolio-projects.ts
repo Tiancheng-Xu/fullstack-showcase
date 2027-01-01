@@ -72,6 +72,35 @@ const DASHBOARD_EVIDENCE_BASE_URL = "https://baby2b.online/evidence";
 
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
 	{
+		id: "poster-workflow",
+		title: "Poster Studio · 海报工坊",
+		desc: "文字、图片与文档组合输入的邀请制多稿视觉创作工作流，支持方案对比、选稿与定向改稿；静态页面已发布，真实生图与云资源联调待验。",
+		summaryPoints: [
+			"输入与编排：围绕用途、比例、稿件数量和参考材料组织多个创意方向；实现输入表单、任务协议、解析边界与选稿改稿流程。",
+			"混合架构：实现 Cloudflare Pages Functions、D1 持久任务队列／租约／配额／幂等、R2 私有素材与成品接口，以及 Mac Python 主动轮询与 Codex App Server 多阶段编排代码。",
+			"工程保障：分阶段独立 Subagent 复核、Checkpoint、异常恢复与图片尺寸校验；70 项自动化测试通过。Access、云端资源绑定、真实生图及正式域名待生产联调。",
+		],
+		status: "进行中",
+		progress: 85,
+		architecture: "SSG + 原生 JavaScript → Cloudflare Pages Functions → D1 持久队列／租约／配额 → R2 私有文件 → Mac Python Worker 主动轮询 → Codex App Server 多阶段规划、生图与质量复核 → 选稿／定向改稿。访问控制和隔离服务身份按架构设计待生产联调。",
+		evidenceUrl: "https://poster-workflow.pages.dev/evidence/",
+		repo: "Tiancheng-Xu/poster-workflow",
+		skills: ["Agent Workflow", "Multi-Agent", "Harness Engineering", "Codex App Server", "Cloudflare Pages Functions", "D1", "R2", "Python", "JavaScript", "Checkpoint / QA", "Access"],
+		evidence: [
+			"静态生产入口及项目自有 Evidence 已完成 HTTP 回读；实际发布提交 487f0de0。",
+			"38 项 JavaScript 与 32 项 Python 自动化测试通过，覆盖输入、任务及资源限制；另有分阶段独立审查。",
+			"未配置云资源时 API 返回 503；真实生图调用、云资源绑定与正式域名未验收。",
+		],
+		details: [
+			"本人主控产品需求、工作流架构和交付，借鉴成熟技能的流程分解与分阶段独立复核方法。",
+			"完整／快速模式、邀请认证、服务身份与素材私有化按各自设计和代码实现范围登记；不将规划或静态发布等同真实生成服务已上线。",
+			"85% 为当前工程进度估计，不是生产验收通过率；暂用已验证的 Pages 地址。",
+		],
+		renderingModes: ["SSG"],
+		ownerPage: "https://poster-workflow.pages.dev/",
+		sourceUpdatedAt: "2027-01-01",
+	},
+	{
 		id: "office-workflow-agent",
 		title: "OfficeFlow 办公流程 Agent",
 		desc: "把业务口语整理为可人核的字段与采购草稿，经版本批准执行后独立核对记录；多源材料与外贸差异分析作为扩展设计。",
