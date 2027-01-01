@@ -46,6 +46,7 @@ export function DashboardContent() {
 		"portfolio-sync",
 		"personal-ai-agent",
 		"office-workflow-agent",
+		"poster-workflow",
 		"github-profile-studio",
 		"fullstack-showcase",
 		"tc-workflow",
@@ -85,6 +86,7 @@ export function DashboardContent() {
 			projectIds: [
 				"personal-ai-agent",
 				"office-workflow-agent",
+				"poster-workflow",
 				"github-profile-studio",
 				"fullstack-showcase",
 				"tc-workflow",
