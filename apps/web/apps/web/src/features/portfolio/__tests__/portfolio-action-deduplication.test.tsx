@@ -76,6 +76,16 @@ describe("project action deduplication", () => {
 		}
 		expect(within(container.querySelector("#projects") as HTMLElement).getByRole("link", { name: "Personal AI Agent 模型训练与本地推理：项目主页" })).toHaveAttribute("href", "https://personal-ai-agent.baby2b.online/");
 	});
+	it("renders Poster Studio in the Dashboard project group with both verified Pages links", () => {
+		const { container } = render(<DashboardContent />);
+		const cards = Array.from(container.querySelectorAll<HTMLElement>(".portfolio-project-card"));
+		const card = cards.find((item) => item.querySelector("h3")?.textContent === "Poster Studio · 海报工坊");
+		expect(card).toBeDefined();
+		if (!card) throw new Error("Missing Poster Studio Dashboard card");
+		const hrefs = Array.from(card.querySelectorAll<HTMLAnchorElement>("a[href]")).map((link) => link.getAttribute("href"));
+		expect(hrefs).toContain("https://poster-workflow.pages.dev/");
+		expect(hrefs).toContain("https://poster-workflow.pages.dev/evidence/");
+	});
 	it("renders the project index without dropping any homepage, evidence, control or repository destination", () => {
 		const { container } = render(<ProjectIndexContent />);
 		const cards = container.querySelectorAll(".portfolio-index-card");

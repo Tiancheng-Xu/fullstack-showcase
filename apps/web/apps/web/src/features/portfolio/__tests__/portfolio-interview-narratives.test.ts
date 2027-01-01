@@ -92,6 +92,7 @@ describe("portfolio interview narratives", () => {
 		expect(source).toContain("引用编号校验不等于语义支持");
 		expect(source).toContain("Qwen3-8B 微调、量化与 Ollama 本机交付和静态网站分别说明");
 		expect(source).toContain("OfficeFlow 办公流程 Agent");
+		expect(source).toContain("Poster Studio · 海报工坊");
 		expect(source).toContain("当前版本采用规则提案且模型关闭");
 		expect(source).toContain("不把合成数据计为真实采购业绩，OCR 增强仍待验");
 		expect(source).toContain("uncertain / manual_review");
@@ -108,13 +109,19 @@ describe("portfolio interview narratives", () => {
 
 describe("PRD public narrative boundaries", () => {
   it("keeps curated projects and evidence while separating design from delivery", () => {
-    expect(PORTFOLIO_PROJECTS).toHaveLength(13);
+    expect(PORTFOLIO_PROJECTS).toHaveLength(14);
     for (const project of PORTFOLIO_PROJECTS) {
       expect(project.summaryPoints).toHaveLength(3);
       expect(JSON.stringify([project.desc, project.summaryPoints])).not.toMatch(
         /\/Users\/|codex:\/\/threads|作业|一灯|yideng/,
       );
     }
+    const poster = PORTFOLIO_PROJECTS.find((project) => project.id === "poster-workflow");
+    expect(poster?.status).toBe("进行中");
+    expect(poster?.progress).toBeLessThan(100);
+    expect(poster?.ownerPage).toBe("https://poster-workflow.pages.dev/");
+    expect(poster?.evidenceUrl).toBe("https://poster-workflow.pages.dev/evidence/");
+    expect(poster?.evidence.join(" ")).toContain("真实生图调用、云资源绑定与正式域名未验收");
     const office = PORTFOLIO_PROJECTS.find((project) => project.id === "office-workflow-agent");
     expect(office?.evidenceUrl).toBe("https://office-workflow-agent.baby2b.online/evidence/");
     expect(office?.summaryPoints?.join(" ")).toContain("扩展设计");
