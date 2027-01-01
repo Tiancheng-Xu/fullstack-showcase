@@ -175,7 +175,7 @@ export function DashboardContent() {
 		{
 			title: "Poster Studio · 海报工坊",
 			meta: "主控 · 多稿视觉创作 / 云端与本机 Agent 混合架构",
-			body: "主控多模态输入、候选方案、选稿与迭代的产品流程，设计邀请制与隔离服务身份。实现 Pages Functions、D1 任务租约与配额、R2 私有素材接口、Mac Python 轮询及 Codex App Server 分阶段编排，并用独立复核、Checkpoint 与异常对账约束执行。70 项自动化测试通过，静态生产页面已发布；Access、云资源绑定、真实生图与正式域名待生产验收。",
+			body: "主控多模态输入、候选方案、选稿与迭代的产品流程，设计邀请制与隔离服务身份。实现 Pages Functions、D1 任务租约与配额、R2 私有素材接口、Mac Python 轮询及 Codex App Server 分阶段编排，并用独立复核、Checkpoint 与异常对账约束执行。70 项自动化测试通过，静态生产页面已发布；独立非管理员服务身份、每任务 macOS 沙箱及 fail-closed 隔离门禁用于防止未经验证的任务执行，本机账户与依赖已准备，隔离探针尚待通过。Access、云资源绑定、真实生图与正式域名待生产验收。",
 		},
 		{
 			title: "GitHub Profile Studio",
