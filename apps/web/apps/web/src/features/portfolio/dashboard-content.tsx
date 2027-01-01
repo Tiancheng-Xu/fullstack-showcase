@@ -171,6 +171,11 @@ export function DashboardContent() {
 			body: "将业务需求转为可信字段，经版本批准后执行并独立核对结果；重点设计人工审批、API / Browser 分工与结果未知时的恢复。已有合成工作区生产交付，当前版本采用规则提案且模型关闭；不把点击成功当业务完成，不把合成数据计为真实采购业绩，OCR 增强仍待验。",
 		},
 		{
+			title: "Poster Studio · 海报工坊",
+			meta: "主控 · 多稿视觉创作 / 云端与本机 Agent 混合架构",
+			body: "主控多模态输入、候选方案、选稿与迭代的产品流程，设计邀请制与隔离服务身份。实现 Pages Functions、D1 任务租约与配额、R2 私有素材接口、Mac Python 轮询及 Codex App Server 分阶段编排，并用独立复核、Checkpoint 与异常对账约束执行。70 项自动化测试通过，静态生产页面已发布；Access、云资源绑定、真实生图与正式域名待生产验收。",
+		},
+		{
 			title: "GitHub Profile Studio",
 			meta: "React、TanStack Router、Hono / Go、SQLite",
 			body: "主控本地优先的 GitHub 公开资料工作台，以统一 API 契约适配 Hono / Node 与 Go 双后端，使用 SQLite 保存白名单字段，通过服务端与 macOS 钥匙串隔离凭据。本机产品交付与公网 API 托管是不同范围；本地保存不等于修改 GitHub 账号或 Profile README。",
